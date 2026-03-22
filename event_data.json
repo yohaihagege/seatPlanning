@@ -1,0 +1,11 @@
+{
+    "name": "MA TABLE UNIQUE",
+    "shape": "Carré",
+    "tables": 1,
+    "seats_per_table": 12,
+    "rect_long": 6,
+    "rect_short": 4,
+    "assignments": {
+        "0": "JOE"
+    }
+}
